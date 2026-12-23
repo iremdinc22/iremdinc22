@@ -45,7 +45,7 @@ I write about how retrieval choices affect RAG quality, how to evaluate generate
 
 - **RAG quality** — Testing how hybrid retrieval and reranking affect the quality of source-grounded answers.
 - **Agent orchestration** — Building workflows that route tasks to specialized agents and track their execution.
-- **Backend reliability** — Handling concurrent bookings and publishing events reliably with Spring Boot and PostgreSQL
+- **Backend reliability** — Handling concurrent bookings and publishing events reliably with Spring Boot and PostgreSQL.
 
 ---
 
